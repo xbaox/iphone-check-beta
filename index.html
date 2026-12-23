@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Проверка β</title>
+    <meta name="description" content="Чек-лист проверки iPhone и Android перед покупкой с рук. Без регистрации, работает без интернета." />
+    <meta name="theme-color" content="#edeff3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Проверка β" />
+    <link rel="apple-touch-icon" href="/iphone-check-beta/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/iphone-check-beta/favicon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Проверка iPhone" />
+    <meta property="og:description" content="Чек-лист проверки iPhone и Android перед покупкой с рук. Без регистрации, работает без интернета." />
+    <meta property="og:image" content="https://xbaox.github.io/iphone-check/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Copies of 1.x look for this line to show «Обновить»: APP_VERSION in single quotes (CLAUDE.md). -->
+    <script>
+      var APP_VERSION = '2026-12-23 10:55';
+      (function () {
+        try {
+          var ui = JSON.parse(localStorage.getItem('iphonecheck-beta.ui') || '{}');
+          if (ui.theme === 'light' || ui.theme === 'dark') document.documentElement.setAttribute('data-theme', ui.theme);
+          if (ui.lang === 'en') document.documentElement.lang = 'en';
+          document.documentElement.setAttribute('data-accent', typeof ui.accent === 'string' ? ui.accent : 'orange');
+        } catch (e) {
+          document.documentElement.setAttribute('data-accent', 'orange');
+        }
+        // iOS and iPadOS: the floating bottom counts from the screen's edge («Оборот», index.html).
+        if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+          document.documentElement.setAttribute('data-ios', '');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/iphone-check-beta/assets/main-2i27mt7l.js"></script>
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/rolldown-runtime-XKyaHtl9.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/install-CoI_Wjv1.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/react-DlmbjZJV.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/react-dom-1flDk5uq.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/jsx-runtime-LKYXHABd.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/Icon-CMs9dlv_.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/overview-Ba3bevkE.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/overlays-CI6tlxCw.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/still-aZvZhyYo.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/router-CzPwbBKl.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/motion-D53wp9_v.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/kit-CEq1cX4c.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/imei-scan-CihHrYX-.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/Sheet-D6eyB1iZ.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/NewCheck-CX9DHntC.js">
+    <link rel="modulepreload" crossorigin href="/iphone-check-beta/assets/toast-CpLch5Yy.js">
+    <link rel="stylesheet" crossorigin href="/iphone-check-beta/assets/main-DxVt1_pF.css">
+  <link rel="manifest" href="/iphone-check-beta/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
